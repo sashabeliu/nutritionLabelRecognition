@@ -1,0 +1,13 @@
+[TYPE] <Title>
+
+Message
+----DO-NOT-EXCEED-------REMOVE-BEFORE-COMMITING--------DO-NOT-EXCEED----
+# - Add line breaks so each line is a maximum of 72 characters
+# - The width of the -DO-NOT-EXCEED- line is exactly 72 characters
+# - Explain the thinking behind the commit
+# - Use the imperative, present tense:
+# - "change" not "changed" nor "changes"
+# - Think of This commit will... or This commit should...
+# - Do not use Markdown
+# - No more than 70 chars
+# - Types are: FEAT, FIX, WIP, DOCS, REF, TEST

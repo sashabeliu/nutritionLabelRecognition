@@ -1,0 +1,15 @@
+#!/bin/sh
+
+BRANCH_NAME=$(git symbolic-ref --short HEAD)  # Get the current branch name
+PREFIX=$(echo "$BRANCH_NAME" | cut -d'-' -f1)  # Extract the text until the first hyphen
+
+COMMIT_MSG_FILE=$1
+TEMP_FILE="$COMMIT_MSG_FILE.tmp"
+
+# Add the extracted prefix to the commit message
+echo "[$PREFIX] $(cat "$COMMIT_MSG_FILE")" > "$TEMP_FILE"
+
+# Replace the original commit message with the modified one
+mv "$TEMP_FILE" "$COMMIT_MSG_FILE"
+
+exit 0
